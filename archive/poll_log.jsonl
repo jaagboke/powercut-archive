@@ -8700,3 +8700,9 @@
 {"dno": "spen", "fetched_at": "2026-11-29T18:00:20.715265+00:00", "ok": true, "status_code": 200, "bytes": 302, "sha256": "1eb0e16663e05f63483129c20ab5a724086c3ad2fbf86ac4d78392a7d94aebf7", "changed": false}
 {"dno": "ukpn", "fetched_at": "2026-11-29T18:00:21.463431+00:00", "ok": true, "status_code": 200, "bytes": 170774, "sha256": "ac2464d29dffd2d8015a7c502b65cd60b1201a5e1ef53a94b0290833fdd2f316", "changed": true, "saved_to": "raw/ukpn/2026-11-29/180021Z.json"}
 {"dno": "enwl", "fetched_at": "2026-11-29T18:00:24.004693+00:00", "ok": true, "status_code": 200, "bytes": 907, "sha256": "33fccccc0f48a5e81c1b8796d307a99319b7e8e8f33e72692e603831ac785724", "changed": false}
+{"dno": "nged", "fetched_at": "2026-11-29T18:01:09.331888+00:00", "ok": true, "status_code": 200, "bytes": 2388, "sha256": "8b52065e191c761be95da28c3a2a629634c6d4c654a4806c8b784f5bdc4dac4c", "changed": false}
+{"dno": "ssen", "fetched_at": "2026-11-29T18:01:09.897143+00:00", "ok": true, "status_code": 200, "bytes": 12746, "sha256": "77f129199aae6548b376fc15d9f8a24f13fdcd6fce4ad35ad12b54e98c99d11d", "changed": false}
+{"dno": "npg", "fetched_at": "2026-11-29T18:01:10.615704+00:00", "ok": true, "status_code": 200, "bytes": 456619, "sha256": "2de7b75da4840a601d55149a24fec7cfca9797d048cc5e12f37f56452d25468a", "changed": false}
+{"dno": "spen", "fetched_at": "2026-11-29T18:01:16.034944+00:00", "ok": true, "status_code": 200, "bytes": 302, "sha256": "1eb0e16663e05f63483129c20ab5a724086c3ad2fbf86ac4d78392a7d94aebf7", "changed": false}
+{"dno": "ukpn", "fetched_at": "2026-11-29T18:01:16.831530+00:00", "ok": true, "status_code": 200, "bytes": 170774, "sha256": "ac2464d29dffd2d8015a7c502b65cd60b1201a5e1ef53a94b0290833fdd2f316", "changed": false}
+{"dno": "enwl", "fetched_at": "2026-11-29T18:01:19.516870+00:00", "ok": true, "status_code": 200, "bytes": 907, "sha256": "33fccccc0f48a5e81c1b8796d307a99319b7e8e8f33e72692e603831ac785724", "changed": false}
