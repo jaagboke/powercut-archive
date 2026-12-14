@@ -60,7 +60,10 @@ def main() -> None:
 
     while True:
         for dno in dnos:
-            rebuild(dno, args.data_dir)
+            try:
+                rebuild(dno, args.data_dir)
+            except Exception as e:
+                print(f"{dno}: FAILED {type(e).__name__}: {e}", flush=True)
         if not args.interval:
             break
         time.sleep(args.interval)
