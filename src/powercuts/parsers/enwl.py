@@ -10,6 +10,8 @@ def parse(content: bytes, fetched_at: datetime | None = None) -> list[Observatio
 
     observations = []
     for row in rows:
+        if not row.get("incident_num"):
+            continue
         point = row.get("geo_point_2d") or {}
         incident_type = row.get("incident_type") or ""
         observations.append(
