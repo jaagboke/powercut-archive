@@ -41106,3 +41106,9 @@
 {"dno": "spen", "fetched_at": "2026-12-18T09:31:27.542945+00:00", "ok": true, "status_code": 200, "bytes": 6175, "sha256": "9ce5c35f5081d52daf5e98e129618a784ac0d7c7d34edee849067252c721a822", "changed": true, "saved_to": "raw/spen/2026-12-18/093127Z.json"}
 {"dno": "ukpn", "fetched_at": "2026-12-18T09:31:28.827590+00:00", "ok": true, "status_code": 200, "bytes": 121583, "sha256": "7f2c727cf69e60cb1bad03a944510895d6fe5482b813f3001413f0c977ef5cd6", "changed": true, "saved_to": "raw/ukpn/2026-12-18/093128Z.json"}
 {"dno": "enwl", "fetched_at": "2026-12-18T09:31:29.736485+00:00", "ok": true, "status_code": 200, "bytes": 1824, "sha256": "763f03a6fbae588eb9e512bbb00e5c9a2a9f064c930501d9e37eb23c6defdf6c", "changed": true, "saved_to": "raw/enwl/2026-12-18/093129Z.json"}
+{"dno": "nged", "fetched_at": "2026-12-18T09:36:17.863839+00:00", "ok": true, "status_code": 200, "bytes": 5766, "sha256": "1382dbf3424b3a7d7da566dabf653a3612f8518764e862cb964508b327f62456", "changed": true, "saved_to": "raw/nged/2026-12-18/093617Z.csv"}
+{"dno": "ssen", "fetched_at": "2026-12-18T09:36:18.360656+00:00", "ok": true, "status_code": 200, "bytes": 26050, "sha256": "48279cdcbe31f9ab369ce4d4e20c1ca9a9919146410bd8cc37fd3b714f0e3e9f", "changed": true, "saved_to": "raw/ssen/2026-12-18/093618Z.json"}
+{"dno": "npg", "fetched_at": "2026-12-18T09:36:19.179771+00:00", "ok": false, "error": "ConnectTimeout: timed out"}
+{"dno": "spen", "fetched_at": "2026-12-18T09:37:19.315358+00:00", "ok": false, "error": "ConnectTimeout: timed out"}
+{"dno": "ukpn", "fetched_at": "2026-12-18T09:38:19.481712+00:00", "ok": false, "error": "ConnectTimeout: timed out"}
+{"dno": "enwl", "fetched_at": "2026-12-18T09:39:19.626820+00:00", "ok": false, "error": "ConnectTimeout: timed out"}
